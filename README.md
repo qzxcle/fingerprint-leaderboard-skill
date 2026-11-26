@@ -26,14 +26,14 @@ does X"* and, with this skill installed, it will:
 Inside Claude Code:
 
 ```
-/plugin marketplace add YOUR-GITHUB-USERNAME/fingerprint-leaderboard-skill
+/plugin marketplace add qzxcle/fingerprint-leaderboard-skill
 /plugin install fingerprint-leaderboard@sentient-fingerprinting
 ```
 
 Or from your shell:
 
 ```bash
-claude plugin marketplace add YOUR-GITHUB-USERNAME/fingerprint-leaderboard-skill
+claude plugin marketplace add qzxcle/fingerprint-leaderboard-skill
 claude plugin install fingerprint-leaderboard@sentient-fingerprinting
 ```
 
