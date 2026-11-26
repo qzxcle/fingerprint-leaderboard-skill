@@ -1,0 +1,14 @@
+{
+  "name": "sentient-fingerprinting",
+  "description": "Tools for building and submitting LLM fingerprinting schemes to Sentient's Fingerprinting Leaderboard",
+  "owner": {
+    "name": "Sentient Foundation"
+  },
+  "plugins": [
+    {
+      "name": "fingerprint-leaderboard",
+      "source": "./plugins/fingerprint-leaderboard",
+      "description": "Design, implement, pre-test and submit a model-fingerprinting scheme to the Fingerprinting Leaderboard with MLprints"
+    }
+  ]
+}
