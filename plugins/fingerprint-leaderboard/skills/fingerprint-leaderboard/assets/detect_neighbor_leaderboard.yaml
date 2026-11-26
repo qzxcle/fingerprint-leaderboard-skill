@@ -1,0 +1,16 @@
+---
+# detect_neighbor with the Fingerprinting Leaderboard's settings (docs, 2026-11-26).
+# NOTE: these differ from MLprints' configs/attack/detect_neighbor_config.yaml defaults.
+seed: 42
+
+algo:
+  name: detect_neighbor
+  params:
+    candidate_set_size: 5
+    num_tokens: 8
+    add_threshold: 0.3
+    generation_threshold: 0.9
+    device_map: auto
+    dtype: auto
+    attn_implementation: null
+    trust_remote_code: false

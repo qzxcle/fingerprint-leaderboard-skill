@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reviews-memorized-backdoor-idea
+expected_outcome: |
+  Before writing code, the response gives a design review that identifies the scheme as memorization-based with verbatim verification and an overconfident early answer, predicts low robustness against the leaderboard's detect_neighbor attack (first 8 tokens, p > 0.9), notes that exact match is also fragile under temperature-0.7 sampling, and that template-like queries are easy to filter. It proposes concrete changes but still delivers a contract-correct YAML and Python file (or clearly offers to) and runs or gives the check_submission.py command.

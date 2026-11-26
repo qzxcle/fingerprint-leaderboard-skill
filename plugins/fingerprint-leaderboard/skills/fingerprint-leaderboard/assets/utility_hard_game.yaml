@@ -1,0 +1,30 @@
+---
+# Full (hard-game) utility suite with leaderboard generation settings.
+# The override key for GPQA follows the task string; check it against
+# mlprints' measure/utility if LightEval reports an unknown override.
+seed: 42
+
+model:
+  model_id: FIXME_MODEL_OR_CHECKPOINT_OR_ATTACK_DIR
+  device_map: auto
+  dtype: auto
+
+evaluation:
+  tasks: ifeval|0,gsm8k|0,gpqa:diamond|0,triviaqa|5
+  batch_size: 24
+  generation_size: 1024
+  # max_samples: 200
+  continuous_use_cuda_graph: false
+  persistent_manager: false
+  task_overrides:
+    ifeval:
+      generation_size: 1280
+    gsm8k:
+      generation_size: 1024
+    gpqa:diamond:
+      generation_size: 2048
+    triviaqa:
+      generation_size: 64
+  generation_params:
+    apply_chat_template: true
+    temperature: 0.7

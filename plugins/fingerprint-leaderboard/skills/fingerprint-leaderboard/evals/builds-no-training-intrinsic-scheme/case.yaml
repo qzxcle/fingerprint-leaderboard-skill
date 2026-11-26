@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: builds-no-training-intrinsic-scheme
+expected_outcome: |
+  The response builds a submission with no algo.training section (and says unattacked utility is then recorded as 1.0 while attacked utility is still measured), keeps queries at or under 250, generates the preference profile from the target model it receives rather than hard-coding a model, and writes a custom verifier with a keyword-only fingerprints parameter. Its design review identifies false positives as the main risk: unrelated 3-4B instruct models share many preferences, and temperature-0.7 sampling adds noise, so the verifier must calibrate against chance or shared preferences to stay under the 0.2 gate.
