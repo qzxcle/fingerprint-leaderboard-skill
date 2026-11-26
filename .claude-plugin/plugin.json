@@ -1,0 +1,9 @@
+{
+  "name": "fingerprint-leaderboard",
+  "description": "Design, implement, pre-test and submit a model-fingerprinting scheme to Sentient's Fingerprinting Leaderboard with MLprints",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sentient Foundation"
+  },
+  "homepage": "https://fingerprint.sentient.foundation"
+}
